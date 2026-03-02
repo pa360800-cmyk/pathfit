@@ -2654,7 +2654,7 @@
               watchable: true
             }));
 
-            var element = DOCUMENT.createElement('svg');
+            var element = DOCUMENT.createElementNS('http://www.w3.org/2000/svg', 'svg');
 
             if (position === '::before') {
               node.insertBefore(element, node.firstChild);

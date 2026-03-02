@@ -1,0 +1,9 @@
+{
+    "extends": ["development"],
+    "hints": {
+        "create-element-svg": "off"
+    },
+    "ignorePatterns": [
+        "public/templates/plugins/fontawesome-free-V6/js/*.min.js"
+    ]
+}
